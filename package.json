@@ -56,7 +56,7 @@
     "cross-env": "^10.0.0",
     "es-toolkit": "^1.45.1",
     "eslint": "^9.32.0",
-    "glob": "^11.0.3",
+    "glob": "^14.0.6",
     "globals": "^16.3.0",
     "hls-parser": "^0.16.0",
     "iptv-playlist-parser": "^0.15.1",
@@ -71,7 +71,12 @@
     "vitest": "^5.0.1"
   },
   "overrides": {
-    "esbuild": "0.23.1",
+    "esbuild": "^0.25.0",
+    "follow-redirects": "^1.16.2",
+    "minimatch": "^11.0.8",
+    "glob": "^14.0.6",
+    "cross-spawn": "^7.1.1",
+    "semver": "^7.8.6",
     "@xmldom/xmldom": ">=0.8.13 <1.0.0"
   }
 }
